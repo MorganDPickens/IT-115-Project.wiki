@@ -10,8 +10,8 @@ This wiki will help delve into the intricate world of software development, wher
                                                         Application Layer
                                                         Presentation Layer
                                                            Data Layer
-                                                         Networking Layer
-                                                         Security Layer
-                                                    User Interface (UI) Layer
+                                                        Networking Layer
+                                                        Security Layer
+                                                   User Interface (UI) Layer
 
                          Dive into our wiki to discovery what these Layers are why they are important!
