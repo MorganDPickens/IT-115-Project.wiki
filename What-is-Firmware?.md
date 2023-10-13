@@ -3,3 +3,4 @@ Firmware is programming that's written to a hardware device's [non-volatile memo
 
 Firmware is installed directly onto a piece of hardware during manufacturing. It is used to run user programs on the device and can be thought of as the software that enables hardware to run.
 
+https://cdn.ttgtmedia.com/rms/onlineimages/itops-software_stack-h.png
