@@ -1,0 +1,4 @@
+What is application 
+An application, commonly called an app, is a computer program or software application designed to perform specific tasks or provide specific services to the user. It is typically run on desktop or mobile operating systems and can be downloaded, installed, and executed on a device. Examples of applications include word processors, web browsers, games, social media platforms, and photo editing tools
+
+The use of applications is for the implementation of software programs on electronic devices such as smartphones, tablets, and computers. Applications can serve various purposes and provide a wide range of functionalities to users. some of the users. Some of the uses are productive and organization, E-commerce, Entertainment, Education, health and fitness, and utility and lifestyle. 
