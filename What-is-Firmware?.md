@@ -1,2 +1,5 @@
-What is Firmware? Definition, Types and Examples
-Firmware is the foundation of the software stack that computer hardware uses for basic operations and to run applications. Hardware makers use embedded firmware to control the functions of various hardware devices and systems, much like a computer's operating system (OS) controls the function of software applications.
+What is firmware?
+Firmware is programming that's written to a hardware device's [non-volatile memory](https://www.techtarget.com/searchstorage/definition/nonvolatile-memory). Non-volatile memory is a form of static random access memory where the content is saved when a hardware device is turned off or loses its external power source.
+
+Firmware is installed directly onto a piece of hardware during manufacturing. It is used to run user programs on the device and can be thought of as the software that enables hardware to run.
+
